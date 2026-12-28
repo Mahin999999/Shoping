@@ -1,0 +1,6 @@
+{
+  "name": "HelloSquare",
+  "description": "Open-source e-commerce platform for Bangladeshi shops — Bangla storefront with COD checkout, landing pages, and a minimal English admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
